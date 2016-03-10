@@ -1,5 +1,5 @@
 Download and install Node.js  
-Download and install the **PhoneGap Developer** app from the Google Play Store.  
+Download and install the **[PhoneGap Developer](https://play.google.com/store/apps/details?id=com.adobe.phonegap.app)** app from the Google Play Store.  
   
 Open command prompt and run the following commands:  
 `npm install -g phonegap`  
