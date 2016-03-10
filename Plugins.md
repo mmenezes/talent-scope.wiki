@@ -1,18 +1,23 @@
-cordova-plugin-device 1.1.1 "Device"  
-cordova-plugin-inappbrowser 1.2.1 "InAppBrowser"  
-cordova-plugin-network-information 1.2.0 "Network Information"  
-cordova-plugin-splashscreen 3.2.0 "Splashscreen"  
-cordova-plugin-whitelist 1.2.1 "Whitelist"  
+cordova-plugin-device  
+cordova-plugin-inappbrowser  
+cordova-plugin-network-information  
+cordova-plugin-splashscreen  
+cordova-plugin-whitelist  
   
-cordova-plugin-camera 2.1.1-dev "Camera"  
-cordova-plugin-contacts 2.0.1 "Contacts"  
-cordova-plugin-dialogs 1.2.0 "Notification"  
-cordova-plugin-file 4.1.1 "File"  
-cordova-plugin-file-transfer 1.5.0 "File Transfer"  
-cordova-plugin-filepath 1.0.2 "FilePath"  
-cordova-plugin-vibration 2.1.0 "Vibration"  
+cordova-plugin-camera  
+cordova-plugin-contacts  
+cordova-plugin-dialogs  
+cordova-plugin-file  
+cordova-plugin-file-transfer  
+cordova-plugin-filepath  
+cordova-plugin-vibration  
   
 com.phonegap.plugins.PushPlugin  
-cordova-plugin-x-toast 2.4.2 "Toast"  
-de.appplant.cordova.plugin.local-notification 0.8.2 "LocalNotification"  
-com.oauthio.plugins.oauthio 0.2.4 "OAuth.io"  
+cordova-plugin-x-toast  
+de.appplant.cordova.plugin.local-notification  
+com.oauthio.plugins.oauthio  
+  
+**cordova plugin list**  
+**cordova plugin add <plugin name>**  
+**cordova plugin remove <plugin name>**  
+**cordova plugin search <plugin keyword>**  
