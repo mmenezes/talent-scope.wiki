@@ -17,7 +17,7 @@ cordova-plugin-x-toast
 de.appplant.cordova.plugin.local-notification  
 com.oauthio.plugins.oauthio  
   
-`**cordova plugin list**`  
-`**cordova plugin add <plugin name>**`  
-`**cordova plugin remove <plugin name>**`  
-`**cordova plugin search <plugin keyword>**`  
+`cordova plugin list`  
+`cordova plugin add <plugin name>`  
+`cordova plugin remove <plugin name>`  
+`cordova plugin search <plugin keyword>`  
