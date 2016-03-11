@@ -1,0 +1,1 @@
+db.user_connections.aggregate([{'$match':{'$text':{'$search':'jquery'}}}]);
